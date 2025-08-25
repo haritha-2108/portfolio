@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haritha R Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Background animation */
+    @keyframes backgroundShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Neon glow text animation */
+    @keyframes neonPulse {
+      0%, 100% {
+        text-shadow:
+          0 0 6px #8a2be2,
+          0 0 12px #8a2be2,
+          0 0 18px #4b0082,
+          0 0 24px #4b0082,
+          0 0 36px #8a2be2;
+        color: #c0a3ff;
+      }
+      50% {
+        text-shadow:
+          0 0 10px #b57fff,
+          0 0 20px #b57fff,
+          0 0 30px #7f5fff,
+          0 0 40px #7f5fff,
+          0 0 60px #b57fff;
+        color: #e6d4ff;
+      }
+    }
+
+    /* Body styling */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #53354a);
+      background-size: 400% 400%;
+      animation: backgroundShift 15s ease infinite;
+      color: #e0e0ff;
+      min-height: 100vh;
+      line-height: 1.6;
+      padding-top: 80px; /* leave space for navbar */
+    }
+
+    /* Navbar styling */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(30, 20, 70, 0.9);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 15px rgba(100, 80, 200, 0.3);
+      z-index: 1000;
+      padding: 12px 0;
+      user-select: none;
+    }
+
+    .navbar ul {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li a {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #c8baff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      text-shadow: 0 0 6px #8a2be2;
+    }
+
+    .navbar ul li a:hover,
+    .navbar ul li a:focus {
+      color: #fff;
+      background: linear-gradient(135deg, #7e57ff, #5e35b1);
+      box-shadow:
+        0 0 10px #9a7eff,
+        0 0 20px #7b50ff;
+      outline: none;
+    }
+
+    /* Header with Name and Profession */
+    header {
+      text-align: center;
+      margin: 40px auto 80px;
+      max-width: 900px;
+      user-select: none;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      font-weight: 900;
+      letter-spacing: 4px;
+      animation: neonPulse 3s ease-in-out infinite;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: #c8baff;
+      text-transform: uppercase;
+      text-shadow: 0 0 8px #8a2be2;
+    }
+
+    /* Sections styling */
+    section {
+      background: rgba(20, 10, 50, 0.8);
+      border-radius: 25px;
+      padding: 60px 30px;
+      margin: 60px auto;
+      max-width: 900px;
+      color: #d1ccffdd;
+      box-shadow:
+        0 0 25px #7a46ff80,
+        inset 0 0 20px #6c27ff80;
+      backdrop-filter: blur(15px);
+    }
+
+    section h2 {
+      color: #bcaaff;
+      font-size: 2.8rem;
+      margin-bottom: 25px;
+      letter-spacing: 2px;
+      font-weight: 800;
+      text-shadow:
+        0 0 10px #a47eff,
+        0 0 20px #7b50ff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Haritha R</h1>
+    <p>Web Developer</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Passionate web developer currently pursuing B.Tech IT (2nd year). Skilled in HTML, CSS, Java, and Python.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>HTML, CSS, Java, Python</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p>B.Tech IT (2nd year)  at nprcet</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Phone: 93422060025</p>
+    <p>Email: haritharamalingam21082@gmail.com</p>
+  </section>
+
+</body>
+</html>
